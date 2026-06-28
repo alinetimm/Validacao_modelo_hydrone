@@ -1,0 +1,12 @@
+data,reason,_timestamp
+"bytearray(b""\xfd\x08\x00\x00\x873Dm\x00\x00\x83\x00\x00\x007\x00d\')\x17"")",invalid MAVLink CRC in msgID 109 0x1729 should be 0x4073,1778527811.883
+bytearray(b'\xfd\x08\x00\x00\x883Dm\x00\x00\x83\x00\x00\x00.\x00d#\x0c\xf1'),invalid MAVLink CRC in msgID 109 0xf10c should be 0x6382,1778527812.8149998
+bytearray(b'\xfd\x08\x00\x00\x893Dm\x00\x00\x83\x00\x00\x00)\x00d%\x14\xb5'),invalid MAVLink CRC in msgID 109 0xb514 should be 0x4fa4,1778527813.724
+"bytearray(b""\xfd\x08\x00\x00\x8a3Dm\x00\x00\x83\x00\x00\x00\'\x00d\'/\xa3"")",invalid MAVLink CRC in msgID 109 0xa32f should be 0xc5d2,1778527814.891
+"bytearray(b""\xfd\x08\x00\x00\x8b3Dm\x00\x00\x83\x00\x00\x00%\x00d\'i%"")",invalid MAVLink CRC in msgID 109 0x2569 should be 0x9b70,1778527815.804
+bytearray(b'\xfd\x08\x00\x00\x8c3Dm\x00\x00\x83\x00\x00\x00#\x00d*\xafp'),invalid MAVLink CRC in msgID 109 0x70af should be 0xe057,1778527816.7319999
+bytearray(b'\xfd\x08\x00\x00\x8d3Dm\x00\x00\x83\x00\x00\x00#\x00d(\x07K'),invalid MAVLink CRC in msgID 109 0x4b07 should be 0x9bcd,1778527817.885
+bytearray(b'\xfd\x08\x00\x00\x8e3Dm\x00\x00\x83\x00\x00\x00#\x00d(&\xd1'),invalid MAVLink CRC in msgID 109 0xd126 should be 0x43b3,1778527818.813
+"bytearray(b'\xfd\x08\x00\x00\x8f3Dm\x00\x00\x83\x00\x00\x00#\x00d,W<')",invalid MAVLink CRC in msgID 109 0x3c57 should be 0x6cf9,1778527819.741
+"bytearray(b""\xfd\x08\x00\x00\x903Dm\x00\x00\x83\x00\x00\x00#\x00d!\'\x80"")",invalid MAVLink CRC in msgID 109 0x8027 should be 0xdfd0,1778527820.8939998
+bytearray(b'\xfd\x08\x00\x00\x913Dm\x00\x00\x83\x00\x00\x00#\x00d$\x8a7'),invalid MAVLink CRC in msgID 109 0x378a should be 0xe942,1778527821.822

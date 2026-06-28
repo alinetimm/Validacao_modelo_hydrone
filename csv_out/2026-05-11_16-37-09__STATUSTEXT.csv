@@ -1,0 +1,112 @@
+severity,text,id,chunk_seq,_timestamp
+6,ArduCopter V4.6.3 (92b0cd78),0,0,1778527753.2389998
+6,ChibiOS: 88b84600,0,0,1778527753.24
+6,Pixhawk6X 00300039 3233510D 38383235,0,0,1778527753.24
+6,IOMCU: 410 2003 411FC231,0,0,1778527753.24
+6,RCOut: Initialising,0,0,1778527753.24
+6,Frame: OCTAQUAD/X,0,0,1778527753.24
+6,Calibrating barometer,0,0,1778527753.951
+6,Barometer 1 calibration complete,0,0,1778527755.564
+6,Barometer 2 calibration complete,0,0,1778527755.6699998
+6,Initialising ArduPilot,0,0,1778527756.273
+6,ArduPilot Ready,0,0,1778527756.273
+6,AHRS: DCM active,0,0,1778527756.273
+6,RCOut: PWM:1-16,0,0,1778527756.46
+6,EKF3 IMU0 initialised,0,0,1778527758.059
+6,EKF3 IMU1 initialised,0,0,1778527758.059
+6,AHRS: EKF3 active,0,0,1778527758.059
+6,EKF3 IMU0 tilt alignment complete,0,0,1778527759.3569999
+6,EKF3 IMU1 tilt alignment complete,0,0,1778527759.3569999
+2,PreArm: RC not found,0,0,1778527781.1239998
+6,Calibrating barometer,0,0,1778527830.9859998
+6,Barometer 1 calibration complete,0,0,1778527832.6039999
+6,Barometer 2 calibration complete,0,0,1778527832.606
+7,RCInput: decoding CRSF(3),0,0,1778527832.701
+7,"ELRS: bootstrap complete, fw 1.00",0,0,1778527833.2359998
+6,Initialising ArduPilot,0,0,1778527833.428
+6,"ELRS: Link rate 250Hz, Telemetry rate 249Hz",0,0,1778527833.4299998
+6,ELRS: RSSI now displays normally,0,0,1778527833.432
+6,ArduPilot Ready,0,0,1778527836.2419999
+6,AHRS: DCM active,0,0,1778527836.244
+6,RCOut: PWM:1-16,0,0,1778527836.435
+6,RC6: AvoidProximity LOW,0,0,1778527836.6469998
+6,EKF3 IMU0 initialised,0,0,1778527838.2489998
+6,EKF3 IMU1 initialised,0,0,1778527838.251
+6,AHRS: EKF3 active,0,0,1778527838.2519999
+6,"ELRS: Link rate 250Hz, Telemetry rate 56Hz",0,0,1778527838.669
+6,EKF3 IMU0 tilt alignment complete,0,0,1778527839.451
+6,EKF3 IMU1 tilt alignment complete,0,0,1778527839.4529998
+6,"ELRS: Link rate 250Hz, Telemetry rate 10Hz",0,0,1778527843.5289998
+6,Initialising ArduPilot,0,0,1778527902.049
+6,Trim OK: roll=6.05 pitch=0.84 yaw=0.00,0,0,1778527903.2319999
+6,"ELRS: Link rate 250Hz, Telemetry rate 82Hz",0,0,1778527958.579
+6,"ELRS: Link rate 250Hz, Telemetry rate 171Hz",0,0,1778527963.674
+4,Radio Failsafe - Disarming,0,0,1778527964.462
+2,PreArm: Radio failsafe on,0,0,1778527965.8569999
+6,"ELRS: Link rate 250Hz, Telemetry rate 71Hz",0,0,1778527968.702
+6,"ELRS: Link rate 250Hz, Telemetry rate 43Hz",0,0,1778527973.7749999
+4,Radio Failsafe Cleared,0,0,1778527974.3539999
+4,Radio Failsafe - Disarming,0,0,1778527976.24
+4,Radio Failsafe Cleared,0,0,1778527976.688
+2,PreArm: EKF attitude is bad,0,0,1778527977.817
+2,PreArm: AHRS: EKF3 still initialising,0,0,1778527977.817
+6,"ELRS: Link rate 250Hz, Telemetry rate 74Hz",0,0,1778527978.741
+4,EKF3 IMU1 forced reset,0,0,1778527981.3249998
+6,EKF3 IMU1 initialised,0,0,1778527981.35
+4,EKF3 IMU0 forced reset,0,0,1778527981.3869998
+6,EKF3 IMU0 initialised,0,0,1778527981.3869998
+6,EKF3 IMU1 tilt alignment complete,0,0,1778527982.7879999
+6,EKF3 IMU0 tilt alignment complete,0,0,1778527982.7879999
+6,"ELRS: Link rate 250Hz, Telemetry rate 24Hz",0,0,1778527983.711
+4,Radio Failsafe - Disarming,0,0,1778527988.1239998
+4,Radio Failsafe Cleared,0,0,1778527988.247
+6,"ELRS: Link rate 250Hz, Telemetry rate 137Hz",0,0,1778527988.941
+6,"ELRS: Link rate 250Hz, Telemetry rate 172Hz",0,0,1778527993.901
+4,Radio Failsafe - Disarming,0,0,1778527994.9529998
+4,Radio Failsafe Cleared,0,0,1778527995.76
+6,"ELRS: Link rate 250Hz, Telemetry rate 95Hz",0,0,1778527998.751
+4,Radio Failsafe - Disarming,0,0,1778528003.428
+4,Radio Failsafe Cleared,0,0,1778528003.767
+6,"ELRS: Link rate 250Hz, Telemetry rate 129Hz",0,0,1778528003.9499998
+6,"ELRS: Link rate 250Hz, Telemetry rate 70Hz",0,0,1778528008.905
+6,"ELRS: Link rate 250Hz, Telemetry rate 143Hz",0,0,1778528019.06
+6,"ELRS: Link rate 250Hz, Telemetry rate 66Hz",0,0,1778528024.0119998
+6,"ELRS: Link rate 250Hz, Telemetry rate 108Hz",0,0,1778528028.925
+6,"ELRS: Link rate 250Hz, Telemetry rate 73Hz",0,0,1778528033.994
+6,"ELRS: Link rate 250Hz, Telemetry rate 36Hz",0,0,1778528038.981
+6,"ELRS: Link rate 250Hz, Telemetry rate 6Hz",0,0,1778528043.971
+2,PreArm: EKF attitude is bad,0,0,1778528088.826
+2,PreArm: AHRS: EKF3 still initialising,0,0,1778528088.826
+6,"ELRS: Link rate 250Hz, Telemetry rate 109Hz",0,0,1778528089.221
+4,Radio Failsafe - Disarming,0,0,1778528090.995
+4,EKF3 IMU0 forced reset,0,0,1778528093.326
+6,EKF3 IMU0 initialised,0,0,1778528093.363
+2,PreArm: EKF attitude is bad,0,0,1778528093.981
+2,PreArm: AHRS: EKF3 still initialising,0,0,1778528093.981
+2,PreArm: Radio failsafe on,0,0,1778528093.981
+4,EKF3 IMU1 forced reset,0,0,1778528093.9819999
+6,EKF3 IMU1 initialised,0,0,1778528093.9819999
+6,EKF3 IMU0 tilt alignment complete,0,0,1778528094.7419999
+6,EKF3 IMU1 tilt alignment complete,0,0,1778528095.254
+6,"ELRS: Link rate 250Hz, Telemetry rate 47Hz",0,0,1778528099.0149999
+4,Radio Failsafe Cleared,0,0,1778528115.224
+6,"ELRS: Link rate 250Hz, Telemetry rate 79Hz",0,0,1778528119.2189999
+6,"ELRS: Link rate 250Hz, Telemetry rate 122Hz",0,0,1778528124.1209998
+6,"ELRS: Link rate 250Hz, Telemetry rate 30Hz",0,0,1778528129.086
+4,Radio Failsafe Cleared,0,0,1778528131.8309999
+6,"ELRS: Link rate 250Hz, Telemetry rate 72Hz",0,0,1778528134.2389998
+6,"ELRS: Link rate 250Hz, Telemetry rate 14Hz",0,0,1778528139.1269999
+6,"ELRS: Link rate 250Hz, Telemetry rate 54Hz",0,0,1778528149.2289999
+2,PreArm: EKF attitude is bad,0,0,1778528153.783
+2,PreArm: AHRS: EKF3 still initialising,0,0,1778528153.784
+6,"ELRS: Link rate 250Hz, Telemetry rate 17Hz",0,0,1778528154.141
+6,"ELRS: Link rate 250Hz, Telemetry rate 73Hz",0,0,1778528179.2459998
+6,"ELRS: Link rate 250Hz, Telemetry rate 15Hz",0,0,1778528189.2359998
+2,PreArm: EKF attitude is bad,0,0,1778528214.859
+2,PreArm: AHRS: EKF3 still initialising,0,0,1778528214.859
+4,EKF3 IMU0 forced reset,0,0,1778528217.8309999
+6,EKF3 IMU0 initialised,0,0,1778528217.8309999
+4,EKF3 IMU1 forced reset,0,0,1778528217.8999999
+6,EKF3 IMU1 initialised,0,0,1778528217.8999999
+6,EKF3 IMU0 tilt alignment complete,0,0,1778528219.224
+6,EKF3 IMU1 tilt alignment complete,0,0,1778528219.303

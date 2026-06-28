@@ -1,0 +1,26 @@
+TimeUS,Message,_timestamp
+63917193,ArduSub V4.5.1 (ed138794),63.917193
+63917201,ChibiOS: 6a85082c,63.917201
+63917244,Pixhawk6X 002A002A 30335107 39323834,63.917244
+63917260,Param space used: 999/5120,63.91726
+63917284,RC Protocol: None,63.917283999999995
+63917294,RCOut: PWM:1-16,63.917294
+63917303,New mission,63.917303
+63917322,New rally,63.917322
+63917339,New fence,63.917339
+68336378,EKF3 IMU0 MAG0 in-flight yaw alignment complete,68.336378
+68536424,EKF3 IMU0 MAG0 in-flight yaw alignment complete,68.536424
+68636397,EKF3 IMU0 MAG0 in-flight yaw alignment complete,68.636397
+68736409,EKF3 IMU0 MAG0 in-flight yaw alignment complete,68.736409
+68836395,EKF3 IMU0 MAG0 in-flight yaw alignment complete,68.836395
+68936414,EKF3 IMU0 MAG0 in-flight yaw alignment complete,68.936414
+69036436,EKF3 IMU0 MAG0 in-flight yaw alignment complete,69.036436
+69136395,EKF3 IMU0 MAG0 in-flight yaw alignment complete,69.136395
+69236408,EKF3 IMU0 MAG0 in-flight yaw alignment complete,69.236408
+69336408,EKF3 IMU0 MAG0 in-flight yaw alignment complete,69.33640799999999
+69436402,EKF3 IMU0 MAG0 in-flight yaw alignment complete,69.436402
+69536417,EKF3 IMU0 MAG0 in-flight yaw alignment complete,69.536417
+69636396,EKF3 IMU0 MAG0 in-flight yaw alignment complete,69.63639599999999
+69736385,EKF3 IMU0 MAG0 in-flight yaw alignment complete,69.736385
+207971209,"MYGCS: 255, heartbeat lost",207.971209
+208441170,Lost manual control,208.44117

@@ -1,0 +1,7 @@
+ensaio,canal,unidade,RMSE,MAE,NRMSE,R2,TheilU,rho,lag,n,valido,observabilidade
+AR -> AGUA,roll,°,2.5590,1.8626,0.3163,-0.7828,0.9976,0.8324,-1.8500,104,fraco (amplitude/fase divergem),observável (ATT) — quantitativa
+AR -> AGUA,pitch,°,4.0470,3.3713,0.2687,-0.0993,0.9997,0.9869,-3.8500,104,fraco (amplitude/fase divergem),observável (ATT) — quantitativa
+AR -> AGUA,sf_up,m/s²,0.9037,0.6991,0.2041,-0.3487,0.7837,0.2806,0.0000,104,sem correlacao (forma/instante divergentes),proxy força específica — estrutural (sem profundidade medida)
+AGUA -> AR,roll,°,13.1428,8.8971,1.0871,-50.0228,0.8909,0.0847,0.0000,200,sem correlacao (forma/instante divergentes),observável (ATT) — quantitativa
+AGUA -> AR,pitch,°,16.5360,11.4787,1.9418,-135.2522,0.9310,0.4532,0.0000,200,sem correlacao (forma/instante divergentes),observável (ATT) — quantitativa
+AGUA -> AR,sf_up,m/s²,1.0469,0.5485,0.8382,-20.2103,0.8411,0.0951,0.0000,200,sem correlacao (forma/instante divergentes),proxy força específica — estrutural (sem profundidade medida)

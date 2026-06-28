@@ -1,0 +1,55 @@
+severity,text,id,chunk_seq,_timestamp
+6,Calibrating barometer,0,0,1778528278.563
+6,ArduCopter V4.6.3 (92b0cd78),0,0,1778528278.563
+6,ChibiOS: 88b84600,0,0,1778528278.563
+6,Pixhawk6X 00300039 3233510D 38383235,0,0,1778528278.563
+6,IOMCU: 410 2003 411FC231,0,0,1778528278.563
+6,RCOut: Initialising,0,0,1778528278.563
+6,Frame: OCTAQUAD/X,0,0,1778528278.563
+6,Barometer 1 calibration complete,0,0,1778528280.6209998
+6,Barometer 2 calibration complete,0,0,1778528280.6209998
+7,RCInput: decoding CRSF(3),0,0,1778528280.6209998
+7,"ELRS: bootstrap complete, fw 1.00",0,0,1778528281.0319998
+6,Initialising ArduPilot,0,0,1778528281.1169999
+6,"ELRS: Link rate 250Hz, Telemetry rate 249Hz",0,0,1778528281.1169999
+6,ELRS: RSSI now displays normally,0,0,1778528281.1169999
+6,ArduPilot Ready,0,0,1778528281.2649999
+6,AHRS: DCM active,0,0,1778528281.2649999
+6,RCOut: PWM:1-16,0,0,1778528281.2649999
+6,RC6: AvoidProximity LOW,0,0,1778528281.593
+6,EKF3 IMU0 initialised,0,0,1778528282.9989998
+6,EKF3 IMU1 initialised,0,0,1778528282.9989998
+6,AHRS: EKF3 active,0,0,1778528282.9989998
+6,EKF3 IMU0 tilt alignment complete,0,0,1778528284.291
+6,EKF3 IMU1 tilt alignment complete,0,0,1778528284.291
+6,"ELRS: Link rate 250Hz, Telemetry rate 55Hz",0,0,1778528285.804
+6,"ELRS: Link rate 250Hz, Telemetry rate 10Hz",0,0,1778528290.8439999
+6,"ELRS: Link rate 250Hz, Telemetry rate 85Hz",0,0,1778528360.824
+6,"ELRS: Link rate 250Hz, Telemetry rate 49Hz",0,0,1778528365.833
+2,PreArm: EKF attitude is bad,0,0,1778528366.0679998
+2,PreArm: AHRS: EKF3 still initialising,0,0,1778528366.0679998
+4,EKF3 IMU0 forced reset,0,0,1778528369.5319998
+6,EKF3 IMU0 initialised,0,0,1778528369.5319998
+6,EKF3 IMU0 tilt alignment complete,0,0,1778528370.7289999
+4,Radio Failsafe - Disarming,0,0,1778528371.125
+4,EKF3 IMU1 forced reset,0,0,1778528374.1439998
+6,EKF3 IMU1 initialised,0,0,1778528374.1439998
+6,EKF3 IMU1 tilt alignment complete,0,0,1778528375.352
+4,Radio Failsafe Cleared,0,0,1778528392.635
+6,"ELRS: Link rate 250Hz, Telemetry rate 7Hz",0,0,1778528405.901
+6,"ELRS: Link rate 250Hz, Telemetry rate 64Hz",0,0,1778528410.9329998
+6,"ELRS: Link rate 250Hz, Telemetry rate 37Hz",0,0,1778528415.8969998
+4,Radio Failsafe - Disarming,0,0,1778528417.329
+4,Radio Failsafe Cleared,0,0,1778528417.3439999
+4,Radio Failsafe - Disarming,0,0,1778528418.832
+4,Radio Failsafe Cleared,0,0,1778528418.9819999
+6,"ELRS: Link rate 250Hz, Telemetry rate 73Hz",0,0,1778528421.1439998
+6,"ELRS: Link rate 250Hz, Telemetry rate 14Hz",0,0,1778528425.9819999
+2,PreArm: EKF attitude is bad,0,0,1778528464.958
+2,PreArm: AHRS: EKF3 still initialising,0,0,1778528464.958
+4,EKF3 IMU1 forced reset,0,0,1778528468.0089998
+6,EKF3 IMU1 initialised,0,0,1778528468.0089998
+6,EKF3 IMU1 tilt alignment complete,0,0,1778528469.317
+4,EKF3 IMU0 forced reset,0,0,1778528469.835
+6,EKF3 IMU0 initialised,0,0,1778528469.835
+6,EKF3 IMU0 tilt alignment complete,0,0,1778528470.9659998
