@@ -1,4 +1,4 @@
-# Metodologia de Validação Dinâmica do Hydrone J v1 — Procedimento Passo a Passo
+# Metodologia de Validação Dinâmica do Hydrone J v1
 
 Veículo híbrido aéreo-subaquático (HUAUV), ~10,25 kg, quatro motores aéreos e três
 propulsores subaquáticos T200 em sistemas independentes. O objetivo da análise foi
@@ -48,7 +48,7 @@ passiva.
 
 ---
 
-## 2. Princípio de não-ajuste (o que torna a validação não-circular)
+## 2. Princípio de não-ajuste 
 
 Antes de qualquer comparação, fixou-se a regra que governa o resto do procedimento:
 **nenhum parâmetro da planta é ajustado aos ensaios contra os quais o modelo será
@@ -136,7 +136,7 @@ logada) e a geometria do mixer não está confirmada — **(C)**.
 
 ---
 
-## 5. Modelo com distúrbios (Caixa-Cinza) — hipótese, não validação
+## 5. Modelo com distúrbios (Caixa-Cinza) 
 
 Na janela passiva, o **modelo sem distúrbios** prevê que a restauração reconduz o nariz ao
 equilíbrio (o pitch sobe de −5,6° para ~0°), enquanto o dado real mostra o nariz
